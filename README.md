@@ -33,7 +33,7 @@ To get started, clone the repository and install the required dependencies. It i
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/srijan050/sabr_project.git](https://github.com/srijan050/sabr_project)
+    git clone https://github.com/srijan050/sabr_project.git
     cd sabr_project
     ```
 
